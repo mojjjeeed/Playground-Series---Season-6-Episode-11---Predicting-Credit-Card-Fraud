@@ -1,0 +1,44 @@
+{
+ "ladder": [
+  [
+   "bank core (20)",
+   20,
+   0.951559787126274
+  ],
+  [
+   "+ GPT-2 target-first",
+   21,
+   0.9519352992459876
+  ],
+  [
+   "+ other public members",
+   35,
+   0.9520261447222377
+  ],
+  [
+   "+ alex/wguesdon/sadam (TabPFN-3.5)",
+   89,
+   0.9521009402551041
+  ],
+  [
+   "+ Nilanjan/Dhananjay/Den Pugovkin",
+   98,
+   0.9521082763066705
+  ],
+  [
+   "+ our K3 models",
+   112,
+   0.9521146335136743
+  ],
+  [
+   "+ our local models",
+   120,
+   0.9521183419362171
+  ]
+ ],
+ "nested": {
+  "public_only": 0.9521082763066705,
+  "all": 0.9521183419362171
+ },
+ "our_helpful": []
+}

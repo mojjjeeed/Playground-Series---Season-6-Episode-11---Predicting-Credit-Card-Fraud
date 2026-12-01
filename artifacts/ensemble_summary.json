@@ -1,0 +1,15 @@
+{
+ "best_single": [
+  "lgbm_digits_h10_5seed",
+  0.950363845404992
+ ],
+ "hillclimb_nested": 0.9505022971574536,
+ "hillclimb_insample": 0.9505379722817544,
+ "lr_stack_nested": 0.9504632808482305,
+ "hc_plus_stack_nested": 0.950502743137681,
+ "hc_weights": {
+  "cat_digits_d4": 0.3333,
+  "lgbm_digits_h10_5seed": 0.3333,
+  "xgb_digits_d2": 0.3333
+ }
+}

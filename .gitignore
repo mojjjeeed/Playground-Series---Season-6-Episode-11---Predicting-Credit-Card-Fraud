@@ -2,20 +2,32 @@
 .env
 .venv/
 
-# data and large outputs
-*.csv
+# competition data and other people's files (not redistributed)
+train.csv
+test.csv
+sample_submission.csv
+original_data/
+external/
+oof/
+
+# big binary outputs
 *.npy
 *.npz
 *.parquet
-oof/
-external/
-artifacts/
-submissions/
+*.pt
+artifacts/*
 
 # not part of this project
 ieee_conferences/
+ieee_conferences*.csv
 
 # junk
 catboost_info/
 __pycache__/
 .DS_Store
+
+# CSVs: only our own submission files (and small summaries) are kept
+*.csv
+!submissions/**/*.csv
+!artifacts/*.json
+!artifacts/univariate_auc.csv

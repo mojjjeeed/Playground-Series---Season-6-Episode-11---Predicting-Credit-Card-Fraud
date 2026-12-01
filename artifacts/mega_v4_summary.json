@@ -1,0 +1,12 @@
+{
+ "members": 120,
+ "variants": {
+  "V0 global ranks, C=0.01": 0.952118,
+  "V1 per-fold ranks, C=0.01": 0.952114,
+  "V3 global ranks, C=0.03": 0.952104,
+  "V2 global ranks, C=0.003": 0.952087,
+  "V5 rank avg(best LR, V4)": 0.951997,
+  "V4 LightGBM stacker": 0.951592
+ },
+ "winner": "V0 global ranks, C=0.01"
+}

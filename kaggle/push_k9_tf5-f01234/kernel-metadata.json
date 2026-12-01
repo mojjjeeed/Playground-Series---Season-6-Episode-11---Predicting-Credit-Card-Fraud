@@ -1,0 +1,22 @@
+{
+  "id": "mojjeed/s6e11-k9-tf5-f01234",
+  "title": "s6e11-k9-tf5-f01234",
+  "code_file": "s6e11-k9-tf5-f01234.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": true,
+  "machine_shape": "TpuV5E8",
+  "enable_internet": true,
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "dataset_sources": [
+    "uditjain13/credit-card-fraud-detection-2026"
+  ],
+  "kernel_sources": [
+    "mojjeed/s6e11-k9-gpt-2-storyteller-tpu"
+  ],
+  "model_sources": []
+}

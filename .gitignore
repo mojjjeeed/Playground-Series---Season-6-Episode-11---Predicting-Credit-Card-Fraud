@@ -1,0 +1,21 @@
+# secrets / env
+.env
+.venv/
+
+# data and large outputs
+*.csv
+*.npy
+*.npz
+*.parquet
+oof/
+external/
+artifacts/
+submissions/
+
+# not part of this project
+ieee_conferences/
+
+# junk
+catboost_info/
+__pycache__/
+.DS_Store

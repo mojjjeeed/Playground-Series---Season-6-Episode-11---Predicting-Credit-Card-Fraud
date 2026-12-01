@@ -1,0 +1,34 @@
+{
+  "id": "mojjeed/s6e11-two-stack-gpt-2-share-lb-0-95257",
+  "title": "S6E11 | Two-Stack + GPT-2 Share | LB 0.95257",
+  "code_file": "s6e11-two-stack-gpt-2-share.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "dataset_sources": [
+    "goodpjw2008/s6e11-oof-bank",
+    "goodpjw2008/s6e11-fraud-series-artifacts",
+    "alexchilton/s6e11-oof-predictions",
+    "wguesdon/s6e11-tree-ensemble-predictions",
+    "sadamtorres/ps-s6e11-tabpfn-gbdt-oof-test-pairs"
+  ],
+  "kernel_sources": [
+    "masayakawamata/s6e11-gpt-2-target-first-classifier-cv-0-9500",
+    "masayakawamata/s6e11-single-logreg-te-features-cv-0-9502",
+    "masayakawamata/s6e11-single-xgb-te-features-cv-0-9504",
+    "megayak/s6e11-per-value-digit-te-shallow-tree-stack",
+    "lazyyeou/s6e11-digit-trie-te-joint-glm-nested-stack",
+    "nilanjansaha123/96-key-digit-trie-gpt-2-full-refit-hybrid",
+    "dhananjayk2609/s6e11-fraud-part-3-glm-and-boosted-trees",
+    "denpugovkin/s6e11-four-leaves-new-view-can-glm-help",
+    "amanatar/s6e11-sovereign-fusion-solution",
+    "goodpjw2008/s6e11-part-10-test-bag-fusion-lb-0-95239"
+  ],
+  "model_sources": []
+}
